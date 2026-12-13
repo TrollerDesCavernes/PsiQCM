@@ -152,6 +152,59 @@ svg.blot{display:block;overflow:visible}
   <div id="rlist"></div></div>
 </section>
 
+<style>
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+@media (max-width:600px){
+ body{font-size:15px}
+ .wrap{padding-left:calc(env(safe-area-inset-left) + 14px);padding-right:calc(env(safe-area-inset-right) + 14px)}
+ .hero{display:grid;grid-template-columns:84px 1fr;align-items:center;gap:4px 12px;text-align:left;padding-top:calc(env(safe-area-inset-top) + 12px)}
+ .hero .ink{width:84px;margin:0;grid-row:span 2}
+ .hero h1{font-size:30px;margin:0}
+ .hero p{margin:2px 0 0;font-size:14px;max-width:none}
+ .stats{grid-column:1/-1;justify-content:flex-start;margin:10px 0 0;gap:6px}
+ .stats span{padding:5px 10px;font-size:12.5px}
+ .subs{gap:10px;margin-top:14px}
+ .sub{min-height:0;padding:13px 14px 12px;border-radius:20px}
+ .sub .bl{width:110px;right:-18px;top:-14px}
+ .sub h2{font-size:19px;max-width:16ch}
+ .sub .rule{font-size:12.5px;margin-top:3px;max-width:none;padding-right:70px}
+ .sub .ft{margin-top:10px}
+ .sub .prog{font-size:12px}.sub .prog i{height:5px;margin-top:4px}
+ .sub .best{font-size:11px}.sub .best b{font-size:22px}
+ .sub .go{font-size:13px;padding:6px 12px}
+ .how{margin-top:16px;gap:8px}
+ .how div{padding:12px;border-radius:14px;font-size:13px}
+ .how b{font-size:14px}
+ .qhead{padding:calc(env(safe-area-inset-top) + 6px) 0 10px}
+ .x{width:38px;height:38px;border-radius:12px;font-size:20px}
+ .qtop{gap:10px}.qtop .t{font-size:13.5px}.qtop .t span{font-size:12px}
+ .qtop .n{font-size:20px}.qtop .n small{font-size:13px}
+ .dots{margin-top:9px;gap:3px}.dots i{height:4px}
+ .qbody{padding-top:14px}
+ .qt{font-size:16.5px;line-height:1.4}
+ .hint{font-size:12px;padding:4px 10px;margin:10px 0 12px}
+ .opts{gap:7px}
+ .op{grid-template-columns:30px 1fr;gap:10px;min-height:46px;padding:8px 11px 8px 8px;border-radius:14px;font-size:15px;line-height:1.35}
+ .op .l{width:30px;height:30px;border-radius:9px;font-size:14px}
+ .acts{margin-top:14px;padding:10px 0 calc(env(safe-area-inset-bottom) + 8px);gap:8px}
+ .btn{min-height:46px;border-radius:14px;font-size:15px}
+ .res{padding:calc(env(safe-area-inset-top) + 16px) 0 18px}
+ .res .bl{width:180px}
+ .res .k{font-size:13px}.res .msg{font-size:21px;margin-top:4px;max-width:20ch}
+ .res .note{font-size:64px;margin:10px 0 4px}.res .note small{font-size:24px}
+ .res .pts{font-size:13.5px}
+ .split{height:9px;margin-top:12px}.leg{font-size:13px;margin-top:8px}
+ .racts{margin:14px 0 4px;gap:8px}
+ .tabs{margin:14px 0 10px;gap:6px}.tab{min-height:36px;padding:0 12px;font-size:13px}
+ .rc{padding:12px;border-radius:16px;margin-bottom:10px}
+ .rc .h b{font-size:14px}.chip{font-size:12px;padding:4px 9px}
+ .rc .q{font-size:14.5px;margin-bottom:8px}
+ .ro{grid-template-columns:24px 1fr;gap:8px;padding:6px 8px;font-size:14px;border-radius:10px}
+ .ro .l{width:24px;height:24px;font-size:12px;line-height:24px;border-radius:7px}
+ .ex{padding:10px 12px;font-size:14px;border-radius:12px}
+ .modal>div{padding:18px;border-radius:20px}.modal h2{font-size:19px}
+}
+</style>
 <script>
 const B={};
 function Q(q,o,a,e,src){return{q,o,a:Array.isArray(a)?a:[a],e,src}}
